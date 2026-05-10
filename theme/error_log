@@ -1,0 +1,8 @@
+[02-May-2020 20:33:21 UTC] PHP Warning:  include_once(header.php): failed to open stream: No such file or directory in /home/razektheone/public_html/black/index.php on line 2
+[02-May-2020 20:33:21 UTC] PHP Warning:  include_once(): Failed opening 'header.php' for inclusion (include_path='.:/opt/alt/php56/usr/share/pear:/opt/alt/php56/usr/share/php') in /home/razektheone/public_html/black/index.php on line 2
+[02-May-2020 20:33:21 UTC] PHP Warning:  include_once(main_carousel.php): failed to open stream: No such file or directory in /home/razektheone/public_html/black/index.php on line 3
+[02-May-2020 20:33:21 UTC] PHP Warning:  include_once(): Failed opening 'main_carousel.php' for inclusion (include_path='.:/opt/alt/php56/usr/share/pear:/opt/alt/php56/usr/share/php') in /home/razektheone/public_html/black/index.php on line 3
+[02-May-2020 20:33:21 UTC] PHP Warning:  include_once(services.php): failed to open stream: No such file or directory in /home/razektheone/public_html/black/index.php on line 4
+[02-May-2020 20:33:21 UTC] PHP Warning:  include_once(): Failed opening 'services.php' for inclusion (include_path='.:/opt/alt/php56/usr/share/pear:/opt/alt/php56/usr/share/php') in /home/razektheone/public_html/black/index.php on line 4
+[02-May-2020 20:33:21 UTC] PHP Warning:  include_once(footer.php): failed to open stream: No such file or directory in /home/razektheone/public_html/black/index.php on line 5
+[02-May-2020 20:33:21 UTC] PHP Warning:  include_once(): Failed opening 'footer.php' for inclusion (include_path='.:/opt/alt/php56/usr/share/pear:/opt/alt/php56/usr/share/php') in /home/razektheone/public_html/black/index.php on line 5
